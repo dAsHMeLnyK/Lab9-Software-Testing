@@ -43,7 +43,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: playwright-report-${{ matrix.browser }}
-          path: Lab-9/Lab9.E2E/playwright-report/
+          path: Lab9.E2E/playwright-report/
           retention-days: 7
 
       - name: Upload traces on failure (${{ matrix.browser }})
@@ -51,5 +51,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: playwright-traces-${{ matrix.browser }}
-          path: Lab-9/Lab9.E2E/test-results/
+          path: Lab9.E2E/test-results/
           retention-days: 7
